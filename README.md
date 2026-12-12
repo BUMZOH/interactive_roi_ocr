@@ -1,0 +1,2 @@
+# interactive_roi_ocr
+画像内の必要な文字だけをマウスで囲み、OCRでテキスト化する半自動OCRツール
